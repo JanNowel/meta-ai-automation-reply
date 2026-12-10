@@ -1,0 +1,20 @@
+{
+  "name": "messenger-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NVIDIA-Powered Personal Messenger Autonomous AI Assistant with Firebase Firestore",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npm --prefix tests install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:prod": "npm --prefix backend install --include=dev && npm --prefix frontend install --include=dev && npm --prefix backend run build && npm --prefix frontend run build",
+    "start:prod": "node backend/dist/server.js",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "test:unit": "npm --prefix backend run test:unit",
+    "test:integration": "npm --prefix backend run test:integration",
+    "test:e2e": "npm --prefix tests run test:e2e",
+    "test": "npm --prefix backend run test"
+  }
+}

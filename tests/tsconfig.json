@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "typeRoots": ["../backend/node_modules/@types", "./node_modules/@types"],
+    "types": ["node"],
+    "paths": {
+      "@backend/*": ["../backend/src/*"],
+      "vitest": ["../backend/node_modules/vitest/dist/index.d.ts"],
+      "vitest/*": ["../backend/node_modules/vitest/*"],
+      "supertest": ["../backend/node_modules/@types/supertest/index.d.ts"]
+    }
+  },
+  "include": ["unit/**/*.ts", "integration/**/*.ts", "e2e/**/*.ts", "playwright.config.ts"]
+}
